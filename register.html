@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Create Account | Codexa Academy</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+
+body{
+
+margin:0;
+
+font-family:Poppins,sans-serif;
+
+background:linear-gradient(135deg,#020617,#0f172a);
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+min-height:100vh;
+
+padding:40px;
+
+}
+
+.register-box{
+
+width:700px;
+
+background:rgba(30,41,59,.85);
+
+backdrop-filter:blur(18px);
+
+padding:40px;
+
+border-radius:25px;
+
+box-shadow:0 20px 60px rgba(0,0,0,.45);
+
+}
+
+.register-box h1{
+
+text-align:center;
+
+margin-bottom:35px;
+
+color:white;
+
+}
+
+.grid{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:20px;
+
+}
+
+.input{
+
+display:flex;
+
+flex-direction:column;
+
+}
+
+.input label{
+
+margin-bottom:8px;
+
+color:#cbd5e1;
+
+}
+
+.input input,
+
+.input select{
+
+padding:15px;
+
+background:#0f172a;
+
+border:none;
+
+border-radius:12px;
+
+color:white;
+
+}
+
+.full{
+
+grid-column:1/3;
+
+}
+
+button{
+
+width:100%;
+
+padding:16px;
+
+margin-top:25px;
+
+background:linear-gradient(45deg,#2563eb,#7c3aed);
+
+border:none;
+
+border-radius:12px;
+
+color:white;
+
+font-size:18px;
+
+cursor:pointer;
+
+}
+
+button:hover{
+
+opacity:.9;
+
+}
+
+.login-link{
+
+text-align:center;
+
+margin-top:25px;
+
+color:white;
+
+}
+
+.login-link a{
+
+color:#60a5fa;
+
+text-decoration:none;
+
+}
+
+@media(max-width:768px){
+
+.grid{
+
+grid-template-columns:1fr;
+
+}
+
+.full{
+
+grid-column:auto;
+
+}
+
+.register-box{
+
+width:100%;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="register-box">
+
+<h1>Create Your Codexa Account</h1>
+
+<form>
+
+<div class="grid">
+
+<div class="input">
+
+<label>Full Name</label>
+
+<input type="text" required>
+
+</div>
+
+<div class="input">
+
+<label>Phone Number</label>
+
+<input type="tel" required>
+
+</div>
+
+<div class="input">
+
+<label>Email</label>
+
+<input type="email" required>
+
+</div>
+
+<div class="input">
+
+<label>Date of Birth</label>
+
+<input type="date">
+
+</div>
+
+<div class="input">
+
+<label>Country</label>
+
+<select>
+
+<option>Egypt</option>
+
+<option>Saudi Arabia</option>
+
+<option>UAE</option>
+
+<option>Kuwait</option>
+
+<option>Qatar</option>
+
+<option>Other</option>
+
+</select>
+
+</div>
+
+<div class="input">
+
+<label>Course</label>
+
+<select>
+
+<option>Front-End</option>
+
+<option>Back-End</option>
+
+<option>Full Stack</option>
+
+<option>Python</option>
+
+<option>Artificial Intelligence</option>
+
+<option>Cyber Security</option>
+
+<option>Robotics</option>
+
+</select>
+
+</div>
+
+<div class="input full">
+
+<label>Password</label>
+
+<input type="password" id="pass" required>
+
+</div>
+
+<div class="input full">
+
+<label>Confirm Password</label>
+
+<input type="password" id="confirm" required>
+
+</div>
+
+</div>
+
+<button>Create Account</button>
+
+</form>
+
+<div class="login-link">
+
+Already have an account?
+
+<a href="login.html">Login</a>
+
+</div>
+
+</div>
+<script>
+
+const form=document.querySelector("form");
+
+const pass=document.getElementById("pass");
+
+const confirm=document.getElementById("confirm");
+
+form.addEventListener("submit",function(e){
+
+if(pass.value!==confirm.value){
+
+e.preventDefault();
+
+alert("Passwords do not match!");
+
+return;
+
+}
+
+if(pass.value.length<8){
+
+e.preventDefault();
+
+alert("Password must be at least 8 characters.");
+
+return;
+
+}
+
+alert("Account Created Successfully!");
+
+});
+
+</script>
+
+</body>
+
+</html>

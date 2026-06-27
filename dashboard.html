@@ -1,0 +1,1178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard | Codexa Academy</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+<div class="logo">
+
+<h2>CODEXA</h2>
+
+<span>Academy</span>
+
+</div>
+
+<ul>
+
+<li class="active">
+<i class="fa-solid fa-house"></i>
+<span>Dashboard</span>
+</li>
+
+<li>
+<i class="fa-solid fa-user-graduate"></i>
+<span>Students</span>
+</li>
+
+<li>
+<i class="fa-solid fa-chalkboard-user"></i>
+<span>Teachers</span>
+</li>
+
+<li>
+<i class="fa-solid fa-book"></i>
+<span>Courses</span>
+</li>
+
+<li>
+<i class="fa-solid fa-video"></i>
+<span>Videos</span>
+</li>
+
+<li>
+<i class="fa-solid fa-file-lines"></i>
+<span>Exams</span>
+</li>
+
+<li>
+<i class="fa-solid fa-calendar-check"></i>
+<span>Attendance</span>
+</li>
+
+<li>
+<i class="fa-brands fa-whatsapp"></i>
+<span>WhatsApp</span>
+</li>
+
+<li>
+<i class="fa-solid fa-phone"></i>
+<span>Calls</span>
+</li>
+
+<li>
+<i class="fa-solid fa-credit-card"></i>
+<span>Subscriptions</span>
+</li>
+
+<li>
+<i class="fa-solid fa-certificate"></i>
+<span>Certificates</span>
+</li>
+
+<li>
+<i class="fa-solid fa-gear"></i>
+<span>Settings</span>
+</li>
+
+<li>
+<i class="fa-solid fa-right-from-bracket"></i>
+<span>Logout</span>
+</li>
+
+</ul>
+
+</aside>
+
+<!-- Main -->
+
+<main class="main">
+
+<header class="topbar">
+
+<h1>Welcome Hossam 👋</h1>
+
+<div class="top-icons">
+
+<i class="fa-solid fa-bell"></i>
+
+<i class="fa-solid fa-envelope"></i>
+
+<img src="images/profile.jpg" width="45">
+
+</div>
+
+</header>
+
+<section class="cards">
+
+<div class="card">
+
+<h2>520</h2>
+
+<p>Total Students</p>
+
+</div>
+
+<div class="card">
+
+<h2>18</h2>
+
+<p>Courses</p>
+
+</div>
+
+<div class="card">
+
+<h2>45K</h2>
+
+<p>Revenue</p>
+
+</div>
+
+<div class="card">
+
+<h2>94%</h2>
+
+<p>Attendance</p>
+
+</div>
+
+</section>
+
+<!-- ===========================
+     STUDENTS MANAGEMENT
+=========================== -->
+
+<section class="students-panel">
+
+<div class="panel-header">
+
+<h2>Students Management</h2>
+
+<div class="panel-actions">
+
+<input type="text" placeholder="🔍 Search Student...">
+
+<select>
+
+<option>All Courses</option>
+
+<option>Front-End</option>
+
+<option>Back-End</option>
+
+<option>Python</option>
+
+<option>AI</option>
+
+<option>Robotics</option>
+
+</select>
+
+<button class="add-btn">
+<i class="fa-solid fa-user-plus"></i>
+Add Student
+</button>
+
+</div>
+
+</div>
+
+<table class="student-table">
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>Photo</th>
+
+<th>Name</th>
+
+<th>Phone</th>
+
+<th>Email</th>
+
+<th>Course</th>
+
+<th>Attendance</th>
+
+<th>Subscription</th>
+
+<th>Actions</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>#1001</td>
+
+<td><img src="images/student1.jpg" width="45"></td>
+
+<td>Ahmed Mohamed</td>
+
+<td>01012345678</td>
+
+<td>ahmed@gmail.com</td>
+
+<td>Front-End</td>
+
+<td>
+<span class="present">25 / 30</span>
+</td>
+
+<td>
+<span class="active-status">Active</span>
+</td>
+
+<td>
+
+<button class="view-btn">
+<i class="fa-solid fa-eye"></i>
+</button>
+
+<button class="edit-btn">
+<i class="fa-solid fa-pen"></i>
+</button>
+
+<button class="delete-btn">
+<i class="fa-solid fa-trash"></i>
+</button>
+
+<button class="whatsapp-btn">
+<i class="fa-brands fa-whatsapp"></i>
+</button>
+
+<button class="call-btn">
+<i class="fa-solid fa-phone"></i>
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>#1002</td>
+
+<td><img src="images/student2.jpg" width="45"></td>
+
+<td>Mohamed Ali</td>
+
+<td>01198765432</td>
+
+<td>mohamed@gmail.com</td>
+
+<td>Python</td>
+
+<td>
+<span class="present">28 / 30</span>
+</td>
+
+<td>
+<span class="expired">Expired</span>
+</td>
+
+<td>
+
+<button class="view-btn">
+<i class="fa-solid fa-eye"></i>
+</button>
+
+<button class="edit-btn">
+<i class="fa-solid fa-pen"></i>
+</button>
+
+<button class="delete-btn">
+<i class="fa-solid fa-trash"></i>
+</button>
+
+<button class="whatsapp-btn">
+<i class="fa-brands fa-whatsapp"></i>
+</button>
+
+<button class="call-btn">
+<i class="fa-solid fa-phone"></i>
+</button>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+<!-- ===========================
+     QUICK ACTIONS
+=========================== -->
+
+<section class="quick-actions">
+
+<div class="action-card">
+
+<i class="fa-solid fa-user-plus"></i>
+
+<h3>Add Student</h3>
+
+<p>Create a new student account.</p>
+
+</div>
+
+<div class="action-card">
+
+<i class="fa-solid fa-book"></i>
+
+<h3>Add Course</h3>
+
+<p>Create a new course.</p>
+
+</div>
+
+<div class="action-card">
+
+<i class="fa-solid fa-video"></i>
+
+<h3>Upload Video</h3>
+
+<p>Upload new lesson.</p>
+
+</div>
+
+<div class="action-card">
+
+<i class="fa-solid fa-file-pdf"></i>
+
+<h3>Upload PDF</h3>
+
+<p>Add learning materials.</p>
+
+</div>
+
+<div class="action-card">
+
+<i class="fa-brands fa-whatsapp"></i>
+
+<h3>Send WhatsApp</h3>
+
+<p>Message all students.</p>
+
+</div>
+
+<div class="action-card">
+
+<i class="fa-solid fa-bell"></i>
+
+<h3>Notifications</h3>
+
+<p>Send announcement.</p>
+
+</div>
+
+</section>
+
+</main>
+
+</div>
+
+<!-- ===========================
+     ATTENDANCE & SUBSCRIPTIONS
+=========================== -->
+
+<section class="attendance-section">
+
+<div class="attendance-header">
+
+<h2>Attendance Management</h2>
+
+<button class="add-btn">
+<i class="fa-solid fa-calendar-plus"></i>
+New Session
+</button>
+
+</div>
+
+<table class="student-table">
+
+<thead>
+
+<tr>
+
+<th>Student</th>
+<th>Course</th>
+<th>Today</th>
+<th>Total Attendance</th>
+<th>Last Attendance</th>
+<th>Actions</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>Ahmed Mohamed</td>
+
+<td>Front-End</td>
+
+<td>
+
+<button class="present-btn">
+✅ Present
+</button>
+
+<button class="absent-btn">
+❌ Absent
+</button>
+
+</td>
+
+<td>
+
+25 Days
+
+</td>
+
+<td>
+
+26/06/2026
+
+</td>
+
+<td>
+
+<button class="view-btn">
+
+<i class="fa-solid fa-eye"></i>
+
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>Mohamed Ali</td>
+
+<td>Python</td>
+
+<td>
+
+<button class="present-btn">
+✅ Present
+</button>
+
+<button class="absent-btn">
+❌ Absent
+</button>
+
+</td>
+
+<td>
+
+18 Days
+
+</td>
+
+<td>
+
+25/06/2026
+
+</td>
+
+<td>
+
+<button class="view-btn">
+
+<i class="fa-solid fa-eye"></i>
+
+</button>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+<!-- ===========================
+     SUBSCRIPTIONS
+=========================== -->
+
+<section class="subscriptions">
+
+<h2>Subscriptions</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Ahmed Mohamed</h3>
+
+<p>Remaining : 12 Days</p>
+
+<button class="renew-btn">
+
+Renew Subscription
+
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>Mohamed Ali</h3>
+
+<p>Expired Yesterday</p>
+
+<button class="renew-btn">
+
+Renew Now
+
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>Ali Hassan</h3>
+
+<p>Remaining : 30 Days</p>
+
+<button class="renew-btn">
+
+Details
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================
+     QUICK CONTACT
+=========================== -->
+
+<section class="quick-contact">
+
+<h2>Quick Contact</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fa-brands fa-whatsapp"></i>
+
+<h3>Send WhatsApp</h3>
+
+<p>Send message to all students.</p>
+
+<button>
+
+Open WhatsApp
+
+</button>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-envelope"></i>
+
+<h3>Send Email</h3>
+
+<p>Email all students.</p>
+
+<button>
+
+Send Email
+
+</button>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-phone"></i>
+
+<h3>Phone Calls</h3>
+
+<p>Call any student directly.</p>
+
+<button>
+
+Open Calls
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================
+     ANALYTICS & REPORTS
+=========================== -->
+
+<section class="analytics">
+
+<div class="section-title">
+
+<h2>Analytics Dashboard</h2>
+
+<button class="add-btn">
+<i class="fa-solid fa-download"></i>
+Download Report
+</button>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-sack-dollar"></i>
+
+<h3>Monthly Revenue</h3>
+
+<h1>45,800 EGP</h1>
+
+<p>+18% This Month</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-user-group"></i>
+
+<h3>Active Students</h3>
+
+<h1>520</h1>
+
+<p>15 New Students</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-book-open"></i>
+
+<h3>Courses</h3>
+
+<h1>18</h1>
+
+<p>3 New Courses</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-graduation-cap"></i>
+
+<h3>Certificates</h3>
+
+<h1>275</h1>
+
+<p>Issued Successfully</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================
+     SCHEDULE
+=========================== -->
+
+<section class="schedule">
+
+<h2>Today's Schedule</h2>
+
+<table class="student-table">
+
+<thead>
+
+<tr>
+
+<th>Time</th>
+
+<th>Course</th>
+
+<th>Teacher</th>
+
+<th>Room</th>
+
+<th>Status</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>10:00 AM</td>
+
+<td>Front-End</td>
+
+<td>Hossam</td>
+
+<td>Lab 1</td>
+
+<td><span class="active-status">Running</span></td>
+
+</tr>
+
+<tr>
+
+<td>01:00 PM</td>
+
+<td>Python</td>
+
+<td>Ahmed</td>
+
+<td>Lab 2</td>
+
+<td><span class="pending-status">Waiting</span></td>
+
+</tr>
+
+<tr>
+
+<td>05:00 PM</td>
+
+<td>Robotics</td>
+
+<td>Ali</td>
+
+<td>Hall A</td>
+
+<td><span class="pending-status">Waiting</span></td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+<!-- ===========================
+     RECENT EXAMS
+=========================== -->
+
+<section class="recent-exams">
+
+<h2>Latest Exams</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Front-End Final Exam</h3>
+
+<p>Students: 65</p>
+
+<p>Average Score: 88%</p>
+
+<button>View Results</button>
+
+</div>
+
+<div class="card">
+
+<h3>Python Quiz</h3>
+
+<p>Students: 40</p>
+
+<p>Average Score: 91%</p>
+
+<button>View Results</button>
+
+</div>
+
+<div class="card">
+
+<h3>AI Test</h3>
+
+<p>Students: 32</p>
+
+<p>Average Score: 84%</p>
+
+<button>View Results</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================
+     FILE MANAGER
+=========================== -->
+
+<section class="files">
+
+<h2>Learning Materials</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-file-pdf"></i>
+
+<h3>HTML Handbook</h3>
+
+<button>Download</button>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-file-pdf"></i>
+
+<h3>CSS Guide</h3>
+
+<button>Download</button>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-video"></i>
+
+<h3>JavaScript Lesson</h3>
+
+<button>Watch</button>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-file-zipper"></i>
+
+<h3>Project Files</h3>
+
+<button>Download</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================
+     NOTIFICATIONS
+=========================== -->
+
+<section class="notifications">
+
+<h2>Recent Notifications</h2>
+
+<ul>
+
+<li>
+🔔 Ahmed Mohamed attended today's lecture.
+</li>
+
+<li>
+📚 New Front-End lesson uploaded.
+</li>
+
+<li>
+💰 Subscription expired for Mohamed Ali.
+</li>
+
+<li>
+🏆 12 certificates issued today.
+</li>
+
+<li>
+📢 Robotics lecture starts at 5:00 PM.
+</li>
+
+</ul>
+
+</section>
+<!-- ===========================
+     SETTINGS
+=========================== -->
+
+<section class="settings">
+
+<h2>System Settings</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Academy Name</h3>
+
+<input type="text" value="Codexa Academy">
+
+</div>
+
+<div class="card">
+
+<h3>WhatsApp Number</h3>
+
+<input type="text" value="+20xxxxxxxxxx">
+
+</div>
+
+<div class="card">
+
+<h3>Support Email</h3>
+
+<input type="email" value="support@codexaacademy.com">
+
+</div>
+
+<div class="card">
+
+<h3>Language</h3>
+
+<select>
+
+<option>English</option>
+
+<option>العربية</option>
+
+</select>
+
+</div>
+
+<div class="card">
+
+<h3>Theme</h3>
+
+<select>
+
+<option>Dark</option>
+
+<option>Light</option>
+
+</select>
+
+</div>
+
+<div class="card">
+
+<h3>Save Settings</h3>
+
+<button class="save-btn">
+
+Save Changes
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================
+     LIVE CHAT
+=========================== -->
+
+<section class="live-chat">
+
+<h2>Student Messages</h2>
+
+<div class="chat-box">
+
+<div class="message student">
+
+<strong>Ahmed:</strong>
+
+Hello, I can't access Lesson 4.
+
+</div>
+
+<div class="message admin">
+
+<strong>You:</strong>
+
+Okay Ahmed, I'll fix it now.
+
+</div>
+
+<div class="message student">
+
+<strong>Mohamed:</strong>
+
+When is the next exam?
+
+</div>
+
+</div>
+
+<input type="text" placeholder="Type your message...">
+
+<button>
+
+Send
+
+</button>
+
+</section>
+
+<!-- ===========================
+     AI ASSISTANT
+=========================== -->
+
+<section class="ai-box">
+
+<h2>Codexa AI Assistant</h2>
+
+<div class="card">
+
+<p>
+
+Ask the AI anything about programming, students, exams or academy management.
+
+</p>
+
+<input type="text" placeholder="Ask Codexa AI...">
+
+<button>
+
+Ask AI
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ===========================
+     WEBSITE STATUS
+=========================== -->
+
+<section class="status">
+
+<h2>System Status</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Website</h3>
+
+<p style="color:lime">
+
+🟢 Online
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Database</h3>
+
+<p style="color:lime">
+
+🟢 Connected
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Server</h3>
+
+<p style="color:lime">
+
+🟢 Running
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Students Online</h3>
+
+<h1>
+
+86
+
+</h1>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================
+     FOOTER
+=========================== -->
+
+<footer>
+
+<p>
+
+© 2026 Codexa Academy | Developed by Hossam Hamdy Abousaada
+
+</p>
+
+</footer>
+
+</main>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

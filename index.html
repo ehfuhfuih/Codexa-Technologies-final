@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Login | Codexa Academy</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+
+body{
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+background:linear-gradient(135deg,#020617,#0f172a);
+overflow:hidden;
+}
+
+.background{
+position:absolute;
+width:100%;
+height:100%;
+background:url("images/login-bg.jpg") center/cover;
+opacity:.15;
+}
+
+.login-container{
+position:relative;
+width:420px;
+background:rgba(30,41,59,.75);
+backdrop-filter:blur(18px);
+padding:40px;
+border-radius:20px;
+box-shadow:0 20px 60px rgba(0,0,0,.5);
+z-index:2;
+}
+
+.logo{
+text-align:center;
+font-size:34px;
+font-weight:700;
+margin-bottom:10px;
+color:#fff;
+}
+
+.logo span{
+color:#2563eb;
+}
+
+.login-container h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+.input-box{
+position:relative;
+margin-bottom:20px;
+}
+
+.input-box input{
+width:100%;
+padding:16px 50px 16px 18px;
+background:#0f172a;
+border:none;
+border-radius:12px;
+color:white;
+font-size:15px;
+}
+
+.input-box i{
+position:absolute;
+right:18px;
+top:18px;
+color:#94a3b8;
+cursor:pointer;
+}
+
+.options{
+display:flex;
+justify-content:space-between;
+font-size:14px;
+margin-bottom:25px;
+}
+
+.options label{
+display:flex;
+gap:8px;
+align-items:center;
+}
+
+.options a{
+color:#60a5fa;
+text-decoration:none;
+}
+
+button{
+width:100%;
+padding:15px;
+border:none;
+border-radius:12px;
+background:linear-gradient(45deg,#2563eb,#7c3aed);
+font-size:17px;
+font-weight:600;
+color:white;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:translateY(-4px);
+}
+
+.register{
+margin-top:25px;
+text-align:center;
+}
+
+.register a{
+color:#60a5fa;
+text-decoration:none;
+}
+
+.social{
+margin-top:30px;
+display:flex;
+justify-content:center;
+gap:18px;
+}
+
+.social a{
+width:45px;
+height:45px;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#0f172a;
+border-radius:50%;
+transition:.3s;
+}
+
+.social a:hover{
+background:#2563eb;
+transform:translateY(-5px);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="login-container">
+
+<div class="logo">
+<span>CODEXA</span> Academy
+</div>
+
+<h2>Welcome Back 👋</h2>
+
+<form id="loginForm">
+
+<div class="input-box">
+<input type="email" placeholder="Email Address" required>
+<i class="fa-solid fa-envelope"></i>
+</div>
+
+<div class="input-box">
+<input type="password" id="password" placeholder="Password" required>
+<i class="fa-solid fa-eye" id="eye"></i>
+</div>
+
+<div class="options">
+<label>
+<input type="checkbox">
+Remember Me
+</label>
+<a href="#">Forgot Password?</a>
+</div>
+
+<button type="submit">
+Login
+</button>
+
+</form>
+
+<div class="register">
+Don't have an account?
+<a href="register.html">Create Account</a>
+</div>
+
+<div class="social">
+<a href="#"><i class="fab fa-google"></i></a>
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+<a href="#"><i class="fab fa-github"></i></a>
+</div>
+
+</div>
+
+<script>
+
+const eye = document.getElementById("eye");
+const password = document.getElementById("password");
+
+eye.onclick = function () {
+if (password.type === "password") {
+password.type = "text";
+eye.classList.replace("fa-eye", "fa-eye-slash");
+} else {
+password.type = "password";
+eye.classList.replace("fa-eye-slash", "fa-eye");
+}
+};
+
+document.getElementById("loginForm").addEventListener("submit", function (e) {
+e.preventDefault();
+window.location.href = "12.html";
+});
+
+</script>
+
+</body>
+</html>

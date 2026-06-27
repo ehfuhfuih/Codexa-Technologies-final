@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Support</title>
+<style>
+body{
+background:#0f172a;
+color:white;
+font-family:Arial;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+form{
+background:#1e293b;
+padding:30px;
+border-radius:12px;
+width:350px;
+}
+
+input,button{
+width:100%;
+padding:12px;
+margin:8px 0;
+border:none;
+border-radius:8px;
+}
+
+button{
+background:#2563eb;
+color:white;
+cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<form id="supportForm">
+
+<input type="text" id="name" placeholder="Full Name" required>
+<input type="email" id="email" placeholder="Email" required>
+<input type="tel" id="phone" placeholder="Phone Number" required>
+<input type="tel" id="phone" placeholder="proplem" required>
+
+<button type="submit">Send</button>
+
+</form>
+
+<script>
+document.getElementById("supportForm").addEventListener("submit",function(e){
+e.preventDefault();
+
+const name=document.getElementById("name").value;
+const email=document.getElementById("email").value;
+const phone=document.getElementById("phone").value;
+
+const message =
+`Support Request:%0AName: ${name}%0AEmail: ${email}%0APhone: ${phone}`;
+
+// رقمك
+const whatsappNumber = "201226700389"; // +20 مصر
+
+window.open(`https://wa.me/${whatsappNumber}?text=${message}`, "_blank");
+});
+</script>
+
+</body>
+</html>
